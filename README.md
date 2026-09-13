@@ -1,58 +1,133 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Personal Developer Portfolio & Digital Projects Showcase
+### M. Rakha Mughits Wijaya — Full-Stack Web Developer & Digital Technology Professional
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Website portofolio dan Content Management System (CMS) profesional yang dibangun menggunakan **Laravel 11**, **Tailwind CSS**, **Alpine.js**, dan **Blade Components** sesuai dengan spesifikasi blueprint resmi.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🚀 Tech Stack
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+| Layer | Teknologi | Fungsi |
+|---|---|---|
+| **Backend** | Laravel 11 / PHP 8.3+ | Arsitektur MVC, routing, Eloquent ORM, form validation, policies |
+| **Frontend** | Blade + Tailwind CSS + Alpine.js | UI Dark Premium, komponen modular, interaksi reaktif |
+| **Database** | SQLite (Dev) / MySQL (Prod) | Data proyek, kategori, teknologi, pesan masuk, dll. |
+| **Auth** | Laravel Breeze | Keamanan otentikasi login admin & middleware protektif |
+| **Build Tool** | Vite + PostCSS | Kompilasi aset CSS/JS super cepat |
+| **Version Control** | Git | Kontrol versi & deployment tracking |
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 🎨 Konsep Visual (Dark Premium)
+- **Background Utama**: `#0A0A0A`
+- **Surface & Cards**: `#111111` & `#161618`
+- **Text**: Primary `#FFFFFF`, Secondary `#A0A0A0` / `#94A3B8`
+- **Accent**: `#7E3FA2` / `#9333EA` / `#A855F7`
+- **Gaya Desain**: Tipografi bersih (*Plus Jakarta Sans*), whitespace seimbang, glassmorphism halus, ambient glow neon, transisi halus tanpa efek berlebihan.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 📁 9 Showcase Proyek Digital (Pre-seeded & Database Managed)
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Semua proyek dikelola melalui basis data dan dapat diedit/ditambah melalui Admin CMS:
+1. **BeritaBandungRaya.com** — Portal berita digital regional Bandung Raya.
+2. **Ekbisindo.com** — Media informasi ekonomi dan pasar bisnis nasional.
+3. **JurnalIndonesiaUpdate.com** — Saluran update isu kebijakan publik & regulasi.
+4. **LiputanBandung.com** — Portal gaya hidup kota, seni budaya, dan galeri visual.
+5. **DestinasiBandung.co.id** — Direktori pariwisata, kuliner, dan perhotelan Jawa Barat.
+6. **Inspira.tv** — Ekosistem penyiaran televisi interaktif & streaming video online.
+7. **Sentragaruda.id** — Portal korporat resmi Sentra Garuda & profil layanan.
+8. **Petikhasil.id** — Platform agritech rantai pasok komoditas pertanian lokal.
+9. **System-Sentragaruda.id** — Dashboard enterprise internal & alur operasional terintegrasi.
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 🔑 Kredensial Administrator Awal (CMS)
 
+Setelah menjalankan database seeder:
+- **URL Login Admin**: `http://localhost:8000/login`
+- **Dashboard CMS**: `http://localhost:8000/admin`
+- **Email**: `admin@rakhawijaya.dev`
+- **Password**: `Password123!`
+
+*(Catatan: Segera perbarui password admin setelah login pertama melalui halaman Profile).*
+
+---
+
+## 💻 Panduan Menjalankan di Lokal
+
+### Prasyarat:
+- PHP 8.3+ (ekstensi `pdo_sqlite` / `pdo_mysql`, `mbstring`, `openssl`, `curl`, `gd` aktif)
+- Composer 2.x
+- Node.js v20+ & NPM
+
+### Langkah Instalasi:
+
+1. **Clone / Buka Direktori Project**:
+   ```bash
+   cd rakha-portfolio
+   ```
+
+2. **Setup Dependencies**:
+   ```bash
+   composer install
+   npm install
+   ```
+
+3. **Setup Environment**:
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
+
+4. **Jalankan Migrasi & Database Seeder**:
+   ```bash
+   php artisan migrate:fresh --seed
+   ```
+
+5. **Hubungkan Storage Symlink**:
+   ```bash
+   php artisan storage:link
+   ```
+
+6. **Build Aset Frontend**:
+   ```bash
+   npm run build
+   # atau untuk mode live reload saat development:
+   npm run dev
+   ```
+
+7. **Jalankan Server Lokal**:
+   ```bash
+   php artisan serve
+   ```
+   Buka di browser: [http://localhost:8000](http://localhost:8000)
+
+---
+
+## 🧪 Pengujian Otomatis (Automated Tests)
+
+Jalankan test suite lengkap untuk memverifikasi seluruh fungsionalitas rute, otentikasi, form kontak, dan CMS:
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+php artisan test
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## 🌐 Checklist Deployment Produksi (Hosting / VPS)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- [x] Konfigurasi `.env` production:
+  - Ubah `APP_ENV=production`
+  - Ubah `APP_DEBUG=false`
+  - Set `APP_URL=https://nama-domain-anda.com`
+  - Konfigurasi kredensial MySQL (`DB_CONNECTION=mysql`, `DB_HOST`, `DB_DATABASE`, dll.)
+- [x] Jalankan `php artisan migrate --force` di server.
+- [x] Jalankan `php artisan storage:link` untuk symlink upload gambar.
+- [x] Jalankan `npm run build` sebelum rilis ke server.
+- [x] Jalankan cache optimasi Laravel:
+  ```bash
+  php artisan config:cache
+  php artisan route:cache
+  php artisan view:cache
+  ```
+- [x] SEO telah siap: Title dinamis, OpenGraph, `robots.txt`, dan `sitemap.xml` dinamis di `/sitemap.xml`.
