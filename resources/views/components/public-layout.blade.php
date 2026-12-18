@@ -40,20 +40,20 @@
     <!-- Vite Assets -->
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="bg-[#0A0A0A] text-white min-h-screen flex flex-col font-sans antialiased selection:bg-purple-600 selection:text-white relative overflow-x-hidden">
+<body class="bg-white text-zinc-900 min-h-screen flex flex-col font-sans antialiased selection:bg-purple-600 selection:text-white relative overflow-x-hidden">
     <!-- Ambient Background Lighting -->
-    <div class="fixed top-0 left-1/4 w-[600px] h-[600px] bg-purple-900/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
-    <div class="fixed bottom-0 right-1/4 w-[500px] h-[500px] bg-indigo-950/15 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+    <div class="fixed top-0 left-1/4 w-[600px] h-[600px] bg-purple-200/25 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+    <div class="fixed bottom-0 right-1/4 w-[500px] h-[500px] bg-indigo-100/40 rounded-full blur-[140px] pointer-events-none -z-10"></div>
 
     <!-- Navigation -->
     <x-navbar />
 
     <!-- Flash Messages -->
     @if (session('success'))
-        <div x-data="{ show: true }" x-show="show" x-transition x-init="setTimeout(() => show = false, 5000)" class="fixed bottom-6 right-6 z-50 max-w-md bg-emerald-950/90 border border-emerald-600/50 text-emerald-200 px-5 py-4 rounded-2xl shadow-2xl backdrop-blur-xl flex items-center gap-3">
-            <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        <div x-data="{ show: true }" x-show="show" x-transition x-init="setTimeout(() => show = false, 5000)" class="fixed bottom-6 right-6 z-50 max-w-md bg-emerald-50 border border-emerald-300 text-emerald-800 px-5 py-4 rounded-2xl shadow-xl backdrop-blur-xl flex items-center gap-3">
+            <svg class="w-5 h-5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
             <div class="text-sm font-medium">{{ session('success') }}</div>
-            <button @click="show = false" class="ml-auto text-emerald-400 hover:text-emerald-200">
+            <button @click="show = false" class="ml-auto text-emerald-600 hover:text-emerald-800">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
             </button>
         </div>

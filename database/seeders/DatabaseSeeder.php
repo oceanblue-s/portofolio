@@ -102,6 +102,7 @@ class DatabaseSeeder extends Seeder
                     'Secure Media Uploads & Caching Delivery System',
                 ],
                 'website_url' => 'https://beritabandungraya.com',
+                'hero_image' => 'projects/beritabandungraya.jpg',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 1,
@@ -125,6 +126,7 @@ class DatabaseSeeder extends Seeder
                     'Automated Database Backup & Caching Akurat',
                 ],
                 'website_url' => 'https://ekbisindo.com',
+                'hero_image' => 'projects/ekbisindo.jpg',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 2,
@@ -148,6 +150,7 @@ class DatabaseSeeder extends Seeder
                     'Lightweight Asset Delivery untuk pembaca dengan koneksi terbatas',
                 ],
                 'website_url' => 'https://jurnalindonesiaupdate.com',
+                'hero_image' => 'projects/jurnalindonesiaupdate.jpg',
                 'featured' => false,
                 'published' => true,
                 'sort_order' => 3,
@@ -171,6 +174,7 @@ class DatabaseSeeder extends Seeder
                     'Integrasi tautan media sosial dan sharing multi-platform',
                 ],
                 'website_url' => 'https://liputanbandung.com',
+                'hero_image' => 'projects/liputanbandung.jpg',
                 'featured' => false,
                 'published' => true,
                 'sort_order' => 4,
@@ -194,6 +198,7 @@ class DatabaseSeeder extends Seeder
                     'Desain Visual Menarik dengan Navigasi Cepat',
                 ],
                 'website_url' => 'https://destinasibandung.co.id',
+                'hero_image' => 'projects/destinasibandung.jpg',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 5,
@@ -217,6 +222,7 @@ class DatabaseSeeder extends Seeder
                     'Player Adaptif Ramah Koneksi Seluler Rendah',
                 ],
                 'website_url' => 'https://inspira.tv',
+                'hero_image' => 'projects/inspira.jpg',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 6,
@@ -240,6 +246,7 @@ class DatabaseSeeder extends Seeder
                     'Optimasi Waktu Muat Tinggi & Keamanan Kelas Enterprise',
                 ],
                 'website_url' => 'https://sentragaruda.id',
+                'hero_image' => 'projects/sentragaruda.jpg',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 7,
@@ -263,6 +270,7 @@ class DatabaseSeeder extends Seeder
                     'Alur Pemesanan & Permohonan Kerjasama Pasokan Efisien',
                 ],
                 'website_url' => 'https://petikhasil.id',
+                'hero_image' => 'projects/petikhasil.jpg',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 8,
@@ -286,6 +294,7 @@ class DatabaseSeeder extends Seeder
                     'Export Data Laporan, Log Audit Aktivitas, dan Otomasi Workflow',
                 ],
                 'website_url' => 'https://system.sentragaruda.id',
+                'hero_image' => 'projects/system-sentragaruda.png',
                 'featured' => true,
                 'published' => true,
                 'sort_order' => 9,
@@ -302,7 +311,7 @@ class DatabaseSeeder extends Seeder
 
             $pData['category_id'] = $cat->id;
 
-            $project = Project::firstOrCreate(['slug' => $pData['slug']], $pData);
+            $project = Project::updateOrCreate(['slug' => $pData['slug']], $pData);
 
             $attachIds = [];
             foreach ($techSlugs as $ts) {

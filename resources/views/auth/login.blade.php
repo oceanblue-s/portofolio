@@ -27,14 +27,14 @@
         <!-- Remember Me -->
         <div class="block mt-4">
             <label for="remember_me" class="inline-flex items-center cursor-pointer">
-                <input id="remember_me" type="checkbox" class="rounded bg-zinc-900 border-zinc-700 text-purple-600 shadow-sm focus:ring-purple-500 focus:ring-offset-zinc-900" name="remember">
-                <span class="ms-2 text-xs text-zinc-400">{{ __('Remember me') }}</span>
+                <input id="remember_me" type="checkbox" class="rounded bg-white border-zinc-300 text-purple-600 shadow-sm focus:ring-purple-500" name="remember">
+                <span class="ms-2 text-xs text-zinc-600">{{ __('Remember me') }}</span>
             </label>
         </div>
 
-        <div class="flex items-center justify-between mt-6 pt-4 border-t border-zinc-800/80">
+        <div class="flex items-center justify-between mt-6 pt-4 border-t border-zinc-200">
             @if (Route::has('password.request'))
-                <a class="text-xs text-zinc-400 hover:text-purple-400 transition-colors focus:outline-none" href="{{ route('password.request') }}">
+                <a class="text-xs text-zinc-500 hover:text-purple-700 transition-colors focus:outline-none" href="{{ route('password.request') }}">
                     {{ __('Forgot your password?') }}
                 </a>
             @else

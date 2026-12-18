@@ -5,10 +5,10 @@
 
 @php
     $variants = [
-        'purple' => 'bg-purple-950/70 text-purple-300 border-purple-800/60',
-        'zinc' => 'bg-zinc-900 text-zinc-300 border-zinc-800',
-        'green' => 'bg-emerald-950/70 text-emerald-300 border-emerald-800/60',
-        'blue' => 'bg-blue-950/70 text-blue-300 border-blue-800/60',
+        'purple' => 'bg-purple-50 text-purple-700 border-purple-200',
+        'zinc' => 'bg-zinc-100 text-zinc-700 border-zinc-200',
+        'green' => 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        'blue' => 'bg-blue-50 text-blue-700 border-blue-200',
     ];
 
     $sizes = [
